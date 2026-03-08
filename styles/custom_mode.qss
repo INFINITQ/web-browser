@@ -1,0 +1,75 @@
+QWidget {
+  background: #f0f7ff;
+  color: #003366;
+  font-family: Helvetica, sans-serif;
+}
+
+QToolBar {
+  background: #ddeeff;
+  spacing: 4px;
+}
+
+QStatusBar {
+  background: #ddeeff;
+}
+
+QTabBar::tab {
+  background: #cce0ff;
+  padding: 6px;
+  border: 1px solid #99c;
+  border-bottom: none;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+
+QTabBar::tab:selected {
+  background: #f0f7ff;
+}
+
+QLineEdit {
+  background: #fff;
+  border: 1px solid #99c;
+  border-radius: 4px;
+  padding: 4px;
+  color: #003366;
+}
+
+QProgressBar {
+  border: 1px solid #99c;
+  border-radius: 4px;
+  text-align: center;
+}
+
+QProgressBar::chunk {
+  background: #3399ff;
+}
+
+QMenuBar {
+  background: #ddeeff;
+}
+
+QMenu {
+  background: #f0f7ff;
+  border: 1px solid #99c;
+}
+
+QMenu::item:selected {
+  background: #99c;
+  color: #fff;
+}
+
+QDialog {
+  background: #f0f7ff;
+}
+
+QPushButton {
+  background: #cce0ff;
+  border: 1px solid #99c;
+  border-radius: 4px;
+  padding: 4px 8px;
+  color: #003366;
+}
+
+QPushButton:hover {
+  background: #b3d1ff;
+}
